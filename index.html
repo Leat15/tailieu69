@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailieu69 - Tài Liệu Ôn Thi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.jpg">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo" onclick="window.location.reload()">
+            <img src="images/logo.jpg" alt="Logo Tài Liệu 69">
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li class="dropdown">
+                    <a href="javascript:void(0)">ĐÁNH GIÁ TƯ DUY TSA</a>
+                    <ul class="submenu">
+                        <li><a href="#" onclick="showSub('Toán học (TSA)')">Toán học</a></li>
+                        <li><a href="#" onclick="showSub('Đọc Hiểu (TSA)')">Đọc Hiểu</a></li>
+                        <li><a href="#" onclick="showSub('Khoa học (TSA)')">Khoa học</a></li>
+                        <li><a href="#" onclick="showSub('Đề minh họa (TSA)')">Đề minh họa</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="javascript:void(0)">ĐÁNH GIÁ NĂNG LỰC</a>
+                    <ul class="submenu">
+                        <li class="has-inner">
+                            <a href="javascript:void(0)">ĐGNL HN (HSA) »</a>
+                            <ul class="inner-submenu">
+                                <li><a href="#" onclick="showSub('Định lượng HSA')">Định lượng HSA</a></li>
+                                <li><a href="#" onclick="showSub('Định tính HSA')">Định tính HSA</a></li>
+                                <li><a href="#" onclick="showSub('Tiếng Anh HSA')">Tiếng Anh HSA</a></li>
+                                <li><a href="#" onclick="showSub('Khoa học HSA')">Khoa học HSA</a></li>
+                                <li><a href="#" onclick="showSub('Đề minh họa HSA')">Đề minh họa HSA</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-inner">
+                            <a href="javascript:void(0)">ĐGNL TPHCM (V-ACT) »</a>
+                            <ul class="inner-submenu">
+                                <li><a href="#" onclick="showSub('Toán học VACT')">Toán học VACT</a></li>
+                                <li><a href="#" onclick="showSub('Tiếng Anh VACT')">Tiếng Anh VACT</a></li>
+                                <li><a href="#" onclick="showSub('Tiếng Việt VACT')">Tiếng Việt VACT</a></li>
+                                <li><a href="#" onclick="showSub('Khoa học VACT')">Khoa học VACT</a></li>
+                                <li><a href="#" onclick="showSub('Đề minh họa VACT')">Đề minh họa VACT</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-inner">
+                            <a href="javascript:void(0)">ĐGNL SƯ PHẠM »</a>
+                            <ul class="inner-submenu">
+                                <li><a href="#" onclick="showSub('Toán học (SP)')">Toán học (SP)</a></li>
+                                <li><a href="#" onclick="showSub('Ngữ Văn (SP)')">Ngữ Văn (SP)</a></li>
+                                <li><a href="#" onclick="showSub('Tiếng Anh (SP)')">Tiếng Anh (SP)</a></li>
+                                <li><a href="#" onclick="showSub('Vật lý (SP)')">Vật lý (SP)</a></li>
+                                <li><a href="#" onclick="showSub('Hóa học (SP)')">Hóa học (SP)</a></li>
+                                <li><a href="#" onclick="showSub('Sinh học (SP)')">Sinh học (SP)</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="javascript:void(0)">THPT QUỐC GIA</a>
+                    <ul class="submenu scrollable">
+                        <li><a href="#" onclick="showSub('Toán học THPT')">Toán học</a></li>
+                        <li><a href="#" onclick="showSub('Ngữ Văn')">Ngữ Văn</a></li>
+                        <li><a href="#" onclick="showSub('Ngoại ngữ')">Ngoại ngữ</a></li>
+                        <li><a href="#" onclick="showSub('Vật lý')">Vật lý</a></li>
+                        <li><a href="#" onclick="showSub('Hóa học')">Hóa học</a></li>
+                        <li><a href="#" onclick="showSub('Lịch sử')">Lịch sử</a></li>
+                        <li><a href="#" onclick="showSub('Địa lý')">Địa lý</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#" onclick="showSub('IELTS')">IELTS</a></li>
+                <li><a href="#" onclick="showSub('SAT')">SAT</a></li>
+                <li><a href="#" onclick="showSub('Bấm máy Casio')">CASIO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="home-grid">
+            <h1 class="title">Danh mục tài liệu miễn phí</h1>
+            <div class="grid-layout">
+                <div class="clay-card" onclick="showMain('TSA')">
+                    <div class="icon-box"><img src="images/bachkhoa.jpg" alt="TSA">
+                    </div>
+                    <h3>ĐÁNH GIÁ TƯ DUY BÁCH KHOA (TSA)</h3>
+                </div>
+                <div class="clay-card" onclick="showMain('DGNL')">
+                    <div class="icon-box"><img src="images/dhqg.jpg" alt="DGNL">
+                    </div>
+                    <h3>ĐÁNH GIÁ NĂNG LỰC ĐHQG HÀ NỘI (HSA)</h3>
+                </div>
+                <div class="clay-card" onclick="showMain('THPTQG')">
+                    <div class="icon-box"><img src="images/qg.jpg" alt="THPT">
+                    </div>
+                    <h3>TỐT NGHIỆP THPT</h3>
+                </div>
+                <div class="clay-card" onclick="showMain('DGNL_SP')">
+                    <div class="icon-box"><img src="images/hcm.jpg" alt="ĐGNL SP"></div>
+                    <h3>ĐGNL ĐH SƯ PHẠM HÀ NỘI</h3>
+                </div>
+                <div class="clay-card" onclick="showMain('IELTS')">
+                    <div class="icon-box"><img src="images/ielts.jpg" alt="IELTS"></div>
+                    <h3>IELTS</h3>
+                </div>
+                <div class="clay-card" onclick="showMain('CASIO')">
+                    <div class="icon-box"><img src="images/casio.jpg" alt="CASIO"></div>
+                    <h3>TUYỆT KĨ Casio</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="detail-view" class="hidden">
+            <button class="back-btn" onclick="goHome()">← Quay về trang chủ</button>
+            <h2 id="view-title">Tên danh mục</h2>
+            <div class="grid-layout" id="view-items"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

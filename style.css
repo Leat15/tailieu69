@@ -1,0 +1,78 @@
+:root {
+    --bg: #e0eafc;
+    --clay: #f0f4f8;
+    --primary: #6c5ce7;
+    --shadow: 9px 9px 16px #becadb, -9px -9px 16px #ffffff;
+    --inner-shadow: inset 3px 3px 7px #d1d9e6, inset -3px -3px 7px #ffffff;
+}
+
+
+.logo img {
+    height: 70px;
+    width: auto; 
+    display: block; 
+    transition: transform 0.3s ease;
+    border-radius: 15px;
+}
+
+.logo:hover img {
+    transform: scale(1.05);
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: #444;
+}
+
+/* Claymorphism Style */
+.clay-card, .navbar, .back-btn, .submenu {
+    background: var(--clay);
+    border-radius: 25px;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 15px 40px; margin: 20px; position: sticky; top: 10px; z-index: 1000;
+}
+
+.logo { font-size: 22px; font-weight: 900; color: var(--primary); cursor: pointer; }
+
+.nav-links { display: flex; list-style: none; gap: 10px; }
+.nav-links a { text-decoration: none; color: #555; font-weight: 600; padding: 10px 15px; display: block; }
+
+/* Submenu logic */
+.dropdown { position: relative; }
+.submenu {
+    position: absolute; top: 110%; left: 0; display: none;
+    list-style: none; padding: 15px; min-width: 220px;
+}
+.inner-submenu {
+    position: absolute; left: 100%; top: 0; display: none;
+    list-style: none; padding: 15px; background: var(--clay);
+    border-radius: 20px; box-shadow: var(--shadow); min-width: 200px;
+}
+.dropdown:hover > .submenu, .has-inner:hover > .inner-submenu { display: block; }
+
+/* Grid */
+.container { max-width: 1100px; margin: auto; padding: 20px; }
+.grid-layout {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; margin-top: 30px;
+}
+
+.clay-card {
+    padding: 40px 20px; text-align: center; cursor: pointer; transition: 0.3s;
+}
+.clay-card:hover { transform: translateY(-7px); }
+.clay-card:active { box-shadow: var(--inner-shadow); transform: scale(0.98); }
+
+.icon-box img { width: 64px; margin-bottom: 15px; }
+
+/* Scrollbar cho menu THPT */
+.scrollable { max-height: 400px; overflow-y: auto; }
+
+.hidden { display: none; }
+.back-btn { border: none; padding: 12px 24px; cursor: pointer; color: var(--primary); font-weight: 700; margin-bottom: 20px; }
